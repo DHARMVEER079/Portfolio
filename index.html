@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Dharmveer Singh Chauhan - Software Engineer Trainee & Full-Stack Developer featuring projects, skills, and experience.">
+  <title>Dharmveer Singh Chauhan | Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Nav -->
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">DHARMVEER</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Toggle menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="particles-container" id="particles-js"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-in">
+        <span class="pulse-dot"></span> Open for Opportunities
+      </div>
+      <h1 class="hero-title animate-slide-up">
+        Hi, I'm <span class="gradient-text">Dharmveer</span>
+      </h1>
+      <h2 class="hero-subtitle animate-slide-up-delay-1">
+        Software Engineer & Full-Stack Developer
+      </h2>
+      <p class="hero-description animate-slide-up-delay-2">
+        I engineer high-fidelity web platforms with modern user experiences, secure backend architectures, and intelligent AI features. Formerly at Webkul Software.
+      </p>
+      <div class="hero-actions animate-slide-up-delay-3">
+        <a href="#projects" class="btn btn-primary">
+          Explore Work <i data-lucide="arrow-down" class="btn-icon"></i>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          Contact Me <i data-lucide="mail" class="btn-icon"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span class="scroll-mouse">
+        <span class="scroll-wheel"></span>
+      </span>
+      <span class="scroll-text">Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About & Stats Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Academic & Professional Foundations</h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-card glass-card">
+          <div class="card-icon"><i data-lucide="graduation-cap"></i></div>
+          <h3>Education</h3>
+          <p class="institution">Shri Ramswaroop Memorial College of Engg. & Management, Lucknow</p>
+          <p class="degree">B.Tech in Computer Science & Engineering (2022 - 2026)</p>
+          <div class="badge-grade">CGPA: 8.4</div>
+          
+          <div class="school-history">
+            <div class="school-item">
+              <span class="school-name">Mukularanyam English School, Varanasi (12th)</span>
+              <span class="school-percentage">92% (2020 - 2021)</span>
+            </div>
+            <div class="school-item">
+              <span class="school-name">Mukularanyam English School, Varanasi (10th)</span>
+              <span class="school-percentage">90% (2018 - 2019)</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-stats-grid">
+          <div class="stat-card glass-card">
+            <div class="stat-num" data-val="20">20+</div>
+            <p class="stat-title">Frontend Projects</p>
+            <p class="stat-desc">Crafted interactive layouts using React, Tailwind, and Alpine.js.</p>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-num" data-val="150">150+</div>
+            <p class="stat-title">DSA Problems Solved</p>
+            <p class="stat-desc">Proficient in C++ and JavaScript data structures & algorithms.</p>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon-card"><i data-lucide="award"></i></div>
+            <p class="stat-title">Academic Excellence</p>
+            <p class="stat-desc">Recipient of the Academic Excellence Award in 2024 and 2025.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Work Experience</span>
+        <h2 class="section-title">Professional Milestones</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Software Trainee Engineer</h3>
+                <h4 class="company">Webkul Software</h4>
+              </div>
+              <span class="timeline-date">Jan 2026 - Jul 2026</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Worked on multiple client projects built on the <strong>Magento 2 (PHP)</strong> e-commerce framework.</li>
+              <li>Developed and customized backend modules using PHP, XML, and SQL, and designed GraphQL APIs for storefront features.</li>
+              <li>Built responsive, high-performance user interface components using HTML, CSS, JavaScript, <strong>Alpine.js</strong>, and <strong>Tailwind CSS</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Toolbox</span>
+        <h2 class="section-title">Technical Expertise</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skills-category glass-card">
+          <div class="category-title">
+            <i data-lucide="code"></i> Coding Languages
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skills-category glass-card">
+          <div class="category-title">
+            <i data-lucide="layout"></i> Front-End & Design
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Alpine.js</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skills-category glass-card">
+          <div class="category-title">
+            <i data-lucide="database"></i> Databases & Core CS
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">DBMS</span>
+            <span class="skill-tag">OS</span>
+            <span class="skill-tag">OOPs</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Algorithms</span>
+          </div>
+        </div>
+
+        <div class="skills-category glass-card">
+          <div class="category-title">
+            <i data-lucide="shopping-cart"></i> E-Commerce & Web API
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">Magento 2</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">XML</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">Git / GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Showcase</span>
+        <h2 class="section-title">Deployed Projects</h2>
+      </div>
+
+      <!-- Major Projects with Monitor Frames -->
+      <div class="featured-projects-container">
+        
+        <!-- Project 1: Recall -->
+        <div class="featured-project-row">
+          <div class="monitor-wrapper animate-fade-in-on-scroll">
+            <div class="monitor">
+              <div class="screen-frame">
+                <div class="screen-viewport" onclick="openProjectModal('recall')">
+                  <img src="images/recall.jpg" alt="Recall AI Memory Search Preview">
+                  <div class="screen-overlay">
+                    <span class="view-details"><i data-lucide="zoom-in"></i> Hover/Click to Zoom & View Info</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bezel-bottom">
+                <span class="brand-logo">RECALL OS</span>
+                <div class="power-led"></div>
+              </div>
+              <div class="monitor-neck"></div>
+              <div class="monitor-base"></div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-index">01 / FEATURED</div>
+            <h3>Recall — AI-Powered Personal Digital Memory</h3>
+            <p class="project-headline">Universal "Save & Find Later" Platform & Private Search Engine</p>
+            <p class="project-text">
+              Acts as a secure, local-first hybrid search engine for your digital memory. Saves web links, uploads screenshots/PDFs, writes text notes, and retrieves them using natural-language AI semantic search.
+            </p>
+            <div class="project-tags">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>SQLite</span>
+              <span>Prisma ORM</span>
+              <span>Gemini API</span>
+              <span>Fuse.js</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://recall-rho-kohl.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                Visit Live <i data-lucide="external-link" class="btn-icon"></i>
+              </a>
+              <button class="btn btn-secondary btn-sm" onclick="openProjectModal('recall')">
+                View Architecture <i data-lucide="cpu" class="btn-icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Chronos Time Machine -->
+        <div class="featured-project-row reverse">
+          <div class="monitor-wrapper animate-fade-in-on-scroll">
+            <div class="monitor">
+              <div class="screen-frame">
+                <div class="screen-viewport" onclick="openProjectModal('timemachine')">
+                  <img src="images/digital_time_machine.jpg" alt="Chronos Digital Time Machine Preview">
+                  <div class="screen-overlay">
+                    <span class="view-details"><i data-lucide="zoom-in"></i> Hover/Click to Zoom & View Info</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bezel-bottom">
+                <span class="brand-logo">CHRONOS MON</span>
+                <div class="power-led"></div>
+              </div>
+              <div class="monitor-neck"></div>
+              <div class="monitor-base"></div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-index">02 / FEATURED</div>
+            <h3>Chronos Digital Time Machine</h3>
+            <p class="project-headline">Local-First Background Indexing Daemon & Interactive Timeline</p>
+            <p class="project-text">
+              Automatically reconstructs a timeline of your active window titles, terminal directories, browser tabs, copied snippets, and Git branches. Instantly retrieves logs and project history with local AI indexing.
+            </p>
+            <div class="project-tags">
+              <span>Next.js</span>
+              <span>React</span>
+              <span>Tailwind CSS</span>
+              <span>Lucide Icons</span>
+              <span>Local Indexer</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://digital-time-machine.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                Visit Live <i data-lucide="external-link" class="btn-icon"></i>
+              </a>
+              <button class="btn btn-secondary btn-sm" onclick="openProjectModal('timemachine')">
+                View Architecture <i data-lucide="cpu" class="btn-icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Digital Assessment Portal -->
+        <div class="featured-project-row">
+          <div class="monitor-wrapper animate-fade-in-on-scroll">
+            <div class="monitor">
+              <div class="screen-frame">
+                <div class="screen-viewport" onclick="openProjectModal('assessment')">
+                  <img src="images/digital_assessment_portal.jpg" alt="Digital Assessment Portal Preview">
+                  <div class="screen-overlay">
+                    <span class="view-details"><i data-lucide="zoom-in"></i> Hover/Click to Zoom & View Info</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bezel-bottom">
+                <span class="brand-logo">DAP PANEL</span>
+                <div class="power-led"></div>
+              </div>
+              <div class="monitor-neck"></div>
+              <div class="monitor-base"></div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-index">03 / FEATURED</div>
+            <h3>Digital Assessment Portal</h3>
+            <p class="project-headline">MERN Online Examination Platform with Anti-Cheat & AI evaluation</p>
+            <p class="project-text">
+              Full-stack exam portal offering role-based authentication, tab-switch monitoring as anti-cheat protection (warning notifications with automatic submit triggers), and AI evaluations for descriptive replies using Gemini.
+            </p>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>Gemini AI</span>
+              <span>JWT</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://vercel.com/onestopsolutions1/digital-assement-portal" target="_blank" class="btn btn-primary btn-sm">
+                Project Dashboard <i data-lucide="external-link" class="btn-icon"></i>
+              </a>
+              <button class="btn btn-secondary btn-sm" onclick="openProjectModal('assessment')">
+                View Architecture <i data-lucide="cpu" class="btn-icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: DocumentConvert (DC) -->
+        <div class="featured-project-row reverse">
+          <div class="monitor-wrapper animate-fade-in-on-scroll">
+            <div class="monitor">
+              <div class="screen-frame">
+                <div class="screen-viewport" onclick="openProjectModal('converter')">
+                  <img src="images/document_convert.jpg" alt="DocumentConvert Preview">
+                  <div class="screen-overlay">
+                    <span class="view-details"><i data-lucide="zoom-in"></i> Hover/Click to Zoom & View Info</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bezel-bottom">
+                <span class="brand-logo">DC CONV</span>
+                <div class="power-led"></div>
+              </div>
+              <div class="monitor-neck"></div>
+              <div class="monitor-base"></div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-index">04 / FEATURED</div>
+            <h3>DocumentConvert (DC)</h3>
+            <p class="project-headline">100% Client-Side File & Media Converter Suite</p>
+            <p class="project-text">
+              A responsive file suite performing compression and conversions locally in-browser. Features offline image resizing/compression, PDF merging, CSV-to-JSON structure parsing, and a live markdown workspace.
+            </p>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>Vite</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>Browser APIs</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://document-convert-mocha.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                Visit Live <i data-lucide="external-link" class="btn-icon"></i>
+              </a>
+              <button class="btn btn-secondary btn-sm" onclick="openProjectModal('converter')">
+                View Architecture <i data-lucide="cpu" class="btn-icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: EquiSplit -->
+        <div class="featured-project-row">
+          <div class="monitor-wrapper animate-fade-in-on-scroll">
+            <div class="monitor">
+              <div class="screen-frame">
+                <div class="screen-viewport" onclick="openProjectModal('equisplit')">
+                  <img src="images/equisplit.jpg" alt="EquiSplit Preview">
+                  <div class="screen-overlay">
+                    <span class="view-details"><i data-lucide="zoom-in"></i> Hover/Click to Zoom & View Info</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bezel-bottom">
+                <span class="brand-logo">EQUISPLIT</span>
+                <div class="power-led"></div>
+              </div>
+              <div class="monitor-neck"></div>
+              <div class="monitor-base"></div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-index">05 / FEATURED</div>
+            <h3>EquiSplit</h3>
+            <p class="project-headline">Collaborative Event Expense Manager & Settlement Engine</p>
+            <p class="project-text">
+              A comprehensive Next.js web application designed to simplify shared event expenses. Allows users to create groups, log transactions, track balance splits, and automatically compute optimized debt settlement paths.
+            </p>
+            <div class="project-tags">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>Prisma ORM</span>
+              <span>SQLite</span>
+              <span>BcryptJS</span>
+              <span>JWT</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://equi-split-rose.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                Visit Live <i data-lucide="external-link" class="btn-icon"></i>
+              </a>
+              <button class="btn btn-secondary btn-sm" onclick="openProjectModal('equisplit')">
+                View Architecture <i data-lucide="cpu" class="btn-icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Additional Projects (Secondary Grid) -->
+      <div class="additional-projects">
+        <h3 class="subsection-title">Other Deployed Works</h3>
+        <div class="projects-grid">
+          
+          <!-- Quiz App -->
+          <div class="project-card glass-card">
+            <div class="proj-card-icon"><i data-lucide="help-circle"></i></div>
+            <h3>Quiz Application</h3>
+            <p>Interactive study quiz showcasing multiple-choice questions with score tallying.</p>
+            <div class="proj-card-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://dharmveer079.github.io/Quiz-app/" target="_blank" class="proj-card-link">
+              Launch App <i data-lucide="chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- GPA Finder -->
+          <div class="project-card glass-card">
+            <div class="proj-card-icon"><i data-lucide="calculator"></i></div>
+            <h3>GPA Finder</h3>
+            <p>Calculates cumulative grade point averages for academic marksheets instantly.</p>
+            <div class="proj-card-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://dharmveer079.github.io/Gpa-Finder/" target="_blank" class="proj-card-link">
+              Launch App <i data-lucide="chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- Recipe Details -->
+          <div class="project-card glass-card">
+            <div class="proj-card-icon"><i data-lucide="utensils"></i></div>
+            <h3>Recipe Details</h3>
+            <p>Searches and indexes detailed recipe instructions and ingredients lists from global cuisines.</p>
+            <div class="proj-card-tags">
+              <span>React.js</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://popular-food-recipes079.netlify.app/" target="_blank" class="proj-card-link">
+              Launch App <i data-lucide="chevron-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Start a Conversation</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info glass-card">
+          <h3>Contact Details</h3>
+          <p>Feel free to reach out to discuss job roles, collaborations, or technical projects.</p>
+          
+          <div class="info-items">
+            <div class="info-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:dharmveerchauhan079@gmail.com">dharmveerchauhan079@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+916307499800">+91 6307499800</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <h4>Location</h4>
+                <span>Varanasi, Uttar Pradesh, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/DHARMVEER079" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://www.linkedin.com/in/dharmveer-singh-chauhan-1a3309326" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="portfolioForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full">
+            Send Message <i data-lucide="send" class="btn-icon"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2026 Dharmveer Singh Chauhan. Crafted with premium HTML/CSS/JS.</p>
+        <p class="footer-subtext">Varanasi, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modals -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-container glass-card">
+      <button class="modal-close" onclick="closeProjectModal()" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body" id="modalBody">
+        <!-- Dynamic content goes here -->
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">
+    <i data-lucide="check-circle" class="toast-icon"></i>
+    <span id="toastMessage">Message sent successfully!</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
