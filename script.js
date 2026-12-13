@@ -245,6 +245,81 @@ const projectData = {
       }
     ],
     live: 'https://equi-split-rose.vercel.app/'
+  },
+  keepalive: {
+    title: 'KeepAlive Auth — Automated Project Login Keeper',
+    headline: 'Encrypted Credential Vault & Scheduled Browser Auto-Login Runner',
+    desc: 'Designed specifically to keep free Vercel and hobby auth deployments active without manual logins. Combines an AES-256-GCM encrypted credential vault with scheduled headless Playwright browser login automation.',
+    sections: [
+      {
+        title: 'Core Architecture',
+        points: [
+          '<strong>AES-256-GCM Encrypted Vault</strong>: Each user gets an isolated vault where passwords and custom form credentials are encrypted at rest and never returned in plaintext to the browser UI.',
+          '<strong>Dynamic Form Field Detection</strong>: Supports reorderable fields (Email, Password, Full Name, Username, Workspace ID, Dropdowns, PINs) with automatic label/placeholder detection or optional CSS selectors.',
+          '<strong>Headless Playwright Automation</strong>: Runs real Chromium browser logins on 1, 2, 3, 5, or 7-day intervals (or custom hours) with optional auto-logout and post-login URL verification.',
+          '<strong>GitHub Actions Cron & Batch Runs</strong>: Includes a keep-alive.yml cron workflow running every 6 hours, plus one-click Run Login Now, Run All Due, and Self Keep-Alive triggers with step-by-step execution logs.'
+        ]
+      },
+      {
+        title: 'Tech Stack Summary',
+        points: [
+          '<strong>Frontend</strong>: Next.js (App Router), TypeScript, Tailwind CSS, Lucide Icons.',
+          '<strong>Automation & Security</strong>: Playwright (Headless Chromium), Node.js AES-256-GCM crypto.',
+          '<strong>Database & Scheduling</strong>: PostgreSQL, GitHub Actions Cron, Vercel.'
+        ]
+      }
+    ],
+    live: 'https://keepalive-auth.vercel.app/'
+  },
+  cinetogether: {
+    title: 'CineTogether — Synchronized Watch Party',
+    headline: 'Frame-Synced Movie Streaming with WebRTC Video & Voice Chat',
+    desc: 'A real-time collaborative watch party web app where a host creates a 6-character room for up to 40 participants to watch YouTube links, direct video URLs, or local video uploads (up to 4 GB) together in perfect sync.',
+    sections: [
+      {
+        title: 'Core Architecture',
+        points: [
+          '<strong>Real-Time Playback Synchronization</strong>: Socket.IO synchronizes play, pause, timeline seeks, playback speed (up to 2x YouTube / 16x video), and watch queues across all connected viewers.',
+          '<strong>WebRTC Camera & Voice Chat</strong>: Supports peer-to-peer live video/audio feeds with pin/float camera layouts, local selective mute without echo, and draggable panel resizing.',
+          '<strong>Multi-Source Media & Large Uploads</strong>: Streams YouTube embeds, direct media URLs, and server-hosted local video uploads up to 4 GB via Multer with automatic orphan cleanup.',
+          '<strong>Room Moderation & Interactive Chat</strong>: Provides host lock controls, configurable participant limits (2–40), keyboard shortcuts, and clickable timestamp jumps (e.g. 12:34) in chat.'
+        ]
+      },
+      {
+        title: 'Tech Stack Summary',
+        points: [
+          '<strong>Backend</strong>: Node.js, Express.js, Socket.IO, Multer.',
+          '<strong>Real-Time Media</strong>: WebRTC Peer-to-Peer Audio/Video, YouTube IFrame API.',
+          '<strong>Frontend & Hosting</strong>: Vanilla HTML5/CSS3/JavaScript, Render Cloud.'
+        ]
+      }
+    ],
+    live: 'https://cinetogether-gxt6.onrender.com/'
+  },
+  lexgrid: {
+    title: 'LexGrid — Multiplayer Word Strategy Game',
+    headline: 'Real-Time Crossword Grid Arena with ~80K Word Trie Engine',
+    desc: 'A competitive multiplayer word strategy game where players take turns placing letters on a shared grid (6×6 to 30×30) to form valid English words and climb the live scoreboard.',
+    sections: [
+      {
+        title: 'Core Architecture',
+        points: [
+          '<strong>Trie Dictionary & Porter Stemmer</strong>: Validates moves against an offline ~80,000-word Trie dictionary and filters out duplicate/inflected forms (-s, -es, -ed, -ing) while awarding points for the largest newly formed word per turn.',
+          '<strong>Custom Rooms & Public Arenas</strong>: Features an alphabetically sorted Public Arenas Directory with search, private rooms with host join-approval notifications, and configurable grid sizes and turn timers (5s–300s).',
+          '<strong>Real-Time Socket.IO Synchronization</strong>: Synchronizes tile placements, turn timers, pause/resume controls, and expandable per-player word logs with definitions.',
+          '<strong>Session Persistence & Recovery</strong>: Preserves player identities, grids, turns, and scores across browser refreshes via backend session validation.'
+        ]
+      },
+      {
+        title: 'Tech Stack Summary',
+        points: [
+          '<strong>Frontend</strong>: Next.js (App Router), React, TypeScript, Tailwind CSS, Framer Motion, Canvas Confetti.',
+          '<strong>Backend</strong>: NestJS, Socket.IO, Prisma ORM, SQLite, Jest test suite.',
+          '<strong>Deployment</strong>: Vercel (Frontend) & Render (Backend).'
+        ]
+      }
+    ],
+    live: 'https://frontend-sigma-five-uolgy0op8m.vercel.app/'
   }
 };
 
