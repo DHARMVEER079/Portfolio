@@ -381,16 +381,45 @@ document.getElementById('projectModal').addEventListener('click', (e) => {
   }
 });
 
-// Setup Contact Form Submissions
+// Setup Contact Form Submissions (Real Email via FormSubmit.co)
 function setupContactForm() {
   const form = document.getElementById('portfolioForm');
   const toast = document.getElementById('toast');
   const toastMessage = document.getElementById('toastMessage');
+  const toastIconWrap = document.getElementById('toastIconWrap');
 
   if (!form) return;
 
-  form.addEventListener('submit', (e) => {
+  let toastTimer = null;
+  function showToast(message, isError = false) {
+    if (!toast || !toastMessage) return;
+    toastMessage.textContent = message;
+    toast.classList.toggle('error', isError);
+    if (toastIconWrap) {
+      const iconName = isError ? 'alert-circle' : 'check-circle';
+      toastIconWrap.innerHTML = `<i data-lucide="${iconName}"></i>`;
+      lucide.createIcons();
+    }
+    toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('show');
+    }, 5500);
+  }
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
+
+    const honeypot = document.getElementById('honeypot');
+    if (honeypot && honeypot.value) {
+      form.reset();
+      showToast('Message sent successfully!');
+      return;
+    }
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
 
     const submitBtn = form.querySelector('button[type="submit"]');
     const originalText = submitBtn.innerHTML;
@@ -398,23 +427,41 @@ function setupContactForm() {
     submitBtn.innerHTML = 'Sending Message... <i data-lucide="loader" class="btn-icon animate-spin"></i>';
     lucide.createIcons();
 
-    // Simulate Client-Side Submission Delay
-    setTimeout(() => {
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/dharmveerchauhan079@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _replyto: email,
+          _subject: `Portfolio Inquiry from ${name}`,
+          _template: 'table',
+          _captcha: 'false'
+        })
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (response.ok && (data.success === true || data.success === 'true')) {
+        form.reset();
+        showToast("Message sent! I'll reply to your email shortly.");
+      } else if (data.message && data.message.toLowerCase().includes('activation')) {
+        showToast('One-time activation email sent to Dharmveer. Please confirm it to activate inbox delivery!', false);
+      } else {
+        throw new Error(data.message || 'Submission failed');
+      }
+    } catch (err) {
+      console.error('Contact form error:', err);
+      showToast('Could not send via form. Please email dharmveerchauhan079@gmail.com directly.', true);
+    } finally {
       submitBtn.disabled = false;
       submitBtn.innerHTML = originalText;
       lucide.createIcons();
-      
-      // Clear fields
-      form.reset();
-
-      // Show Success Toast
-      toastMessage.textContent = "Message sent successfully!";
-      toast.classList.add('show');
-      
-      setTimeout(() => {
-        toast.classList.remove('show');
-      }, 4000);
-      
-    }, 1500);
+    }
   });
 }

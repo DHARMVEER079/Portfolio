@@ -1358,6 +1358,38 @@ a {
   color: var(--accent);
 }
 
+.toast.error {
+  border-color: #ef4444;
+}
+
+.toast.error .toast-icon {
+  color: #ef4444;
+}
+
+.form-note {
+  font-size: 0.8rem;
+  color: var(--text-dark);
+  text-align: center;
+  margin-top: -6px;
+}
+
+.form-note a {
+  color: var(--primary);
+}
+
+.form-note a:hover {
+  text-decoration: underline;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
 /* Responsive queries */
 @media (max-width: 991px) {
   .hero-title {
