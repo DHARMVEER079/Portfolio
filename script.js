@@ -381,7 +381,7 @@ document.getElementById('projectModal').addEventListener('click', (e) => {
   }
 });
 
-// Setup Contact Form Submissions (Real Email via FormSubmit.co)
+// Setup Contact Form Submissions (Real Email via Web3Forms)
 function setupContactForm() {
   const form = document.getElementById('portfolioForm');
   const toast = document.getElementById('toast');
@@ -411,7 +411,7 @@ function setupContactForm() {
     e.preventDefault();
 
     const honeypot = document.getElementById('honeypot');
-    if (honeypot && honeypot.value) {
+    if (honeypot && honeypot.checked) {
       form.reset();
       showToast('Message sent successfully!');
       return;
@@ -419,7 +419,11 @@ function setupContactForm() {
 
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
-    const message = document.getElementById('message').value.trim();
+
+    const formData = new FormData(form);
+    formData.set('access_key', '25ef9e42-b319-47aa-90fa-31e324bdece8');
+    formData.set('subject', `Portfolio Inquiry from ${name}`);
+    formData.set('replyto', email);
 
     const submitBtn = form.querySelector('button[type="submit"]');
     const originalText = submitBtn.innerHTML;
@@ -428,31 +432,16 @@ function setupContactForm() {
     lucide.createIcons();
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/ac398e2366bc53895d5a31218c0eea81', {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify({
-          name,
-          email,
-          message,
-          _replyto: email,
-          _subject: `Portfolio Inquiry from ${name}`,
-          _template: 'table',
-          _captcha: 'false',
-          _url: window.location.href
-        })
+        body: formData
       });
 
       const data = await response.json().catch(() => ({}));
 
-      if (response.ok && (data.success === true || data.success === 'true')) {
+      if (response.ok && data.success) {
         form.reset();
         showToast("Message sent! I'll reply to your email shortly.");
-      } else if (data.message && data.message.toLowerCase().includes('activation')) {
-        showToast('One-time activation email sent to Dharmveer. Please confirm it to activate inbox delivery!', false);
       } else {
         throw new Error(data.message || 'Submission failed');
       }
