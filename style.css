@@ -1157,6 +1157,17 @@ a {
   background: rgba(255, 255, 255, 0.04);
 }
 
+.form-group input:-webkit-autofill,
+.form-group input:-webkit-autofill:hover,
+.form-group input:-webkit-autofill:focus,
+.form-group textarea:-webkit-autofill {
+  -webkit-text-fill-color: #fff;
+  -webkit-box-shadow: 0 0 0px 1000px #11151e inset;
+  box-shadow: 0 0 0px 1000px #11151e inset;
+  border-color: var(--border-light);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
 /* Footer styling */
 .main-footer {
   border-top: 1px solid var(--border-light);

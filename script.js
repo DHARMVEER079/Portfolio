@@ -441,7 +441,8 @@ function setupContactForm() {
           _replyto: email,
           _subject: `Portfolio Inquiry from ${name}`,
           _template: 'table',
-          _captcha: 'false'
+          _captcha: 'false',
+          _url: window.location.href
         })
       });
 
