@@ -320,6 +320,56 @@ const projectData = {
       }
     ],
     live: 'https://frontend-sigma-five-uolgy0op8m.vercel.app/'
+  },
+  voiceforge: {
+    title: 'VoiceForge AI — Multilingual Voice Cloning Studio',
+    headline: 'Local Neural Voice Cloning, Hinglish Transliteration & Storytelling Suite',
+    desc: 'A zero-cost neural voice synthesis and cloning studio supporting 59 AI voice personas across 18 languages, with guided mic voice cloning, semantic Hinglish-to-Indic transliteration, and studio-grade audio mastering.',
+    sections: [
+      {
+        title: 'Core Architecture',
+        points: [
+          '<strong>Multi-Engine Local Neural TTS</strong>: Integrates Kokoro-82M Local Neural ONNX (54 voices), Chatterbox Multilingual V3 with LTAS spectral voice matching, and AI4Bharat IndicF5 for Indian and global language synthesis.',
+          '<strong>3-Step Semantic Transliteration</strong>: Converts natural Hinglish, English, or Hindi inputs into Natural, Professional, Casual, or Literal target scripts across 18 languages with live editable previews and emphasis/pause tags.',
+          '<strong>Guided Voice Cloning &amp; Dialogue Mode</strong>: Captures 3 microphone calibration samples (with live mic level and noise indicators) or WAV/MP3/M4A uploads, plus multi-voice Host/Guest dialogue auto-casting.',
+          '<strong>FFmpeg &amp; Scipy Prosody Mastering</strong>: Features 19 speaking styles and emotions, speed/pitch/cadence controls, auto-ducked background music beds, precision pause splicing, and stateless HMAC-SHA256 PWA auth.'
+        ]
+      },
+      {
+        title: 'Tech Stack Summary',
+        points: [
+          '<strong>Backend &amp; AI Engines</strong>: Python, FastAPI / Uvicorn, ONNX Runtime, Kokoro-82M, Chatterbox V3, IndicF5, Scipy, FFmpeg 8.1.',
+          '<strong>Security &amp; Mobile</strong>: Stateless HMAC-SHA256 token auth, Installable Mobile PWA.',
+          '<strong>Hosting</strong>: Render Cloud.'
+        ]
+      }
+    ],
+    live: 'https://voiceforgeai.onrender.com/login'
+  },
+  echosync: {
+    title: 'EchoSync — Real-Time Speech Translator & Audiodub',
+    headline: 'Live Voice & Text Translation Across 20 Indian & 12 Global Languages',
+    desc: 'A real-time speech translation and audiodub companion built for instant cross-language conversations with spoken playback, phonetic "Sounds Like" pronunciation guides, and a floating Mini Captions overlay.',
+    sections: [
+      {
+        title: 'Core Architecture',
+        points: [
+          '<strong>Chrome Keyless + Gemini AI Auto-Fallback</strong>: Runs free out of the box via multi-provider keyless translation (Google GTX, clients5, and MyMemory with bounded caching) and seamlessly supports Gemini 2.0/2.5 Flash for Device/Tab Audio.',
+          '<strong>32 Languages &amp; 17 Phonetic Scripts</strong>: Translates live microphone audio or typed phrases across 20 Indian and 12 global languages with transliterated Sounds Like guides, quick pairs, and Alt+S live language swapping.',
+          '<strong>Earbuds Fast Mode &amp; Chunked MP3 Proxy</strong>: Full-duplex listening eliminates mic-pause lag with earbuds, while an in-memory cached /api/tts MP3 proxy and browser SpeechSynthesis provide male/female voice dubbing.',
+          '<strong>Mini Captions &amp; Stateless Auth</strong>: Includes a pop-out floating subtitle window over YouTube/Zoom/Meet, scrypt + HMAC-SHA256 session authentication (/api/auth/login, /api/health), and installable Mobile PWA support.'
+        ]
+      },
+      {
+        title: 'Tech Stack Summary',
+        points: [
+          '<strong>Frontend</strong>: React 18, Vite, Web Speech API, Lucide Icons, PWA.',
+          '<strong>Backend</strong>: Node.js, Express.js, Multer, @google/genai SDK, scrypt + HMAC-SHA256 auth.',
+          '<strong>Hosting</strong>: Render Cloud.'
+        ]
+      }
+    ],
+    live: 'https://realtimeaudiotranslator.onrender.com/login'
   }
 };
 
